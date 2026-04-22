@@ -1,0 +1,7 @@
+fastapi
+pydantic
+uvicorn
+google-genai
+python-dotenv
+langchain
+crewai
